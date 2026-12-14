@@ -23,7 +23,7 @@ dsh plugin add @illager_aris/dsh-init
 
 装好后重启 Host（或按插件页的提示刷新）。打开任意会话，在输入框里输入 `/`，命令列表里应出现 `/init`。
 
-要求：Node ≥ 22.14，DSH ≥ 0.2.1-rc.3 且 < 0.3.0。
+要求：Node ≥ 22.14，DSH ≥ 0.2.1-rc.3 且 < 0.4.0。
 
 ## 用法
 
